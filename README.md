@@ -2,4 +2,4 @@
 
 Trip pages that work offline on a phone. Each folder is one trip, locked with a passcode.
 
-- [Croatia 2025](https://miguellab813.github.io/trips/croatia-2025/)
+- [Croatia 2025](https://trips-omega-lovat.vercel.app/croatia-2025/)
